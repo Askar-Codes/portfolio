@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+/* ---------------------------------------------------------------------------
+ * Design tokens
+ * Every colour, font and radius the site uses is defined here once.
+ * Tailwind turns them into utilities: bg-canvas, text-muted, border-line, ...
+ * ------------------------------------------------------------------------- */
+@theme {
+  --color-canvas: #0a0a0b;
+  --color-surface: #111113;
+  --color-line: #232327;
+  --color-line-strong: #34343a;
+  --color-ink: #f4f4f5;
+  --color-muted: #8c8c95;
+  --color-accent: #5eb9ae;
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, "SFMono-Regular", monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background-color: color-mix(in oklab, var(--color-accent) 32%, transparent);
+    color: #ffffff;
+  }
+
+  /* One visible focus style for the whole site (keyboard users). */
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+
+  /* Respect the OS-level motion preference. */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
