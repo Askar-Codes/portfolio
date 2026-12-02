@@ -94,7 +94,7 @@ export const ru: Translation = {
       { title: "Фронтенд", items: ["HTML", "CSS", "JavaScript", "Next.js", "Three.js"] },
       { title: "Языки программирования", items: ["Java", "Python"] },
       { title: "Базы данных", items: ["PostgreSQL"] },
-      { title: "Инструменты", items: ["Vercel"] },
+      { title: "Инструменты", items: ["Linux", "GitHub"] },
     ],
   },
 
