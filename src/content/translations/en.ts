@@ -94,7 +94,7 @@ export const en: Translation = {
       { title: "Frontend", items: ["HTML", "CSS", "JavaScript", "Next.js", "Three.js"] },
       { title: "Programming languages", items: ["Java", "Python"] },
       { title: "Databases", items: ["PostgreSQL"] },
-      { title: "Tools", items: ["Linux", "GitHub"] },
+      { title: "Tools", items: ["Vercel", "Linux", "GitHub"] },
     ],
   },
 
