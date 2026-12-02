@@ -40,6 +40,7 @@ export const en: Translation = {
     title: "Learning by building",
     paragraphs: [
       "I'm a second-year Software Engineering student at Astana IT University. I enjoy creating websites and applications — from the initial idea and user interface all the way to implementing features and working with data.",
+      "I also worked on the admissions committee at Astana IT University, helping prospective students with admissions and state grant applications.",
       "I also follow developments in artificial intelligence and new developer tools. I'm curious how AI is changing what companies expect from engineers, which parts of the workflow it simplifies, and how it shapes the way software products are built.",
       "I learn best by doing. I like working on my own projects, trying out new technologies, digging into errors and finding solutions on my own. I believe that building things is what makes technology truly click — it's where you understand how it works and how to apply what you've learned.",
     ],
@@ -90,9 +91,10 @@ export const en: Translation = {
     description:
       "Technologies I've used in personal and academic projects.",
     groups: [
-      { title: "Frontend", items: ["HTML", "CSS", "JavaScript", "Three.js"] },
+      { title: "Frontend", items: ["HTML", "CSS", "JavaScript", "Next.js", "Three.js"] },
       { title: "Programming languages", items: ["Java", "Python"] },
       { title: "Databases", items: ["PostgreSQL"] },
+      { title: "Tools", items: ["Vercel"] },
     ],
   },
 
